@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/SisAzul.Api/SisAzul.Api.csproj" />
+  <Project Path="src/SisAzul.Application/SisAzul.Application.csproj" />
+  <Project Path="src/SisAzul.Domain/SisAzul.Domain.csproj" />
+  <Project Path="src/SisAzul.Infrastructure/SisAzul.Infrastructure.csproj" />
+</Solution>
